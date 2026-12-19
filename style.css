@@ -1,0 +1,298 @@
+/* =====================================
+   SHEngineers - WEBSITE DESIGN
+   Theme: Deep Flamingo Pink
+===================================== */
+
+
+/* 1. GENERAL PAGE SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #29232A;
+    line-height: 1.7;
+}
+
+
+/* 2. NAVIGATION BAR */
+
+header {
+    background-color: #A8174D;
+    padding: 18px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #FFFFFF;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #FFB2CC;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #FFFFFF;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/* 3. WELCOME / HERO SECTION */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 90px 8%;
+    background-color: #FFF5F8;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.subtitle {
+    color: #A8174D;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    line-height: 1.2;
+    margin: 20px 0;
+    color: #29232A;
+}
+
+.hero h1 span {
+    display: block;
+    color: #E83270;
+}
+
+.hero-description {
+    margin-bottom: 30px;
+    max-width: 550px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 18px;
+    display: block;
+    box-shadow: 0 10px 25px rgba(168, 23, 77, 0.15);
+}
+
+
+/* 4. BUTTON DESIGN */
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.primary-button {
+    background-color: #E83270;
+    color: #FFFFFF;
+}
+
+.primary-button:hover {
+    background-color: #A8174D;
+    transform: translateY(-2px);
+}
+
+.secondary-button {
+    background-color: #FFFFFF;
+    color: #A8174D;
+}
+
+.secondary-button:hover {
+    background-color: #FFB2CC;
+    color: #29232A;
+}
+
+
+/* 5. INTRODUCTION SECTION */
+
+.introduction {
+    padding: 70px 10%;
+    text-align: center;
+    background-color: #FFFFFF;
+}
+
+.introduction h2,
+.engineering h2,
+.inspiration h2 {
+    font-size: 32px;
+    color: #A8174D;
+    margin-bottom: 20px;
+}
+
+.introduction p {
+    max-width: 850px;
+    margin: auto;
+}
+
+
+/* 6. BIOMEDICAL ENGINEERING AREAS */
+
+.engineering {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #FFF5F8;
+}
+
+.section-description {
+    margin-bottom: 35px;
+}
+
+.engineering-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.engineering-card {
+    background-color: #FFFFFF;
+    padding: 30px 22px;
+    border-radius: 12px;
+    flex: 1;
+    border: 1px solid #F4C1D1;
+    box-shadow: 0 4px 15px rgba(168, 23, 77, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.engineering-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(168, 23, 77, 0.15);
+}
+
+.engineering-card h3 {
+    color: #E83270;
+    margin-bottom: 15px;
+}
+
+
+/* 7. INSPIRATION SECTION */
+
+.inspiration {
+    padding: 75px 10%;
+    text-align: center;
+    background-color: #E83270;
+    color: #FFFFFF;
+}
+
+.inspiration h2 {
+    color: #FFFFFF;
+}
+
+.inspiration p {
+    margin-bottom: 25px;
+}
+
+
+/* 8. FOOTER */
+
+footer {
+    background-color: #A8174D;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* 9. MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 18px 6%;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding-top: 20px;
+        gap: 15px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .engineering-container {
+        flex-direction: column;
+    }
+
+    .introduction,
+    .engineering {
+        padding: 50px 7%;
+    }
+
+    .inspiration {
+        padding: 55px 7%;
+    }
+
+}
+
+
+/* END OF SHEngineers WEBSITE DESIGN */
